@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Шахматные головоломки</title>
+<link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Шахматные головоломки</h1>
+<div id="board"></div>
+<section>
+<h2 id="title"></h2>
+<p id="task"></p>
+<div id="msg" aria-live="polite"></div>
+<div class="row">
+<button class="act" id="hint">Подсказка</button>
+<button class="act" id="show">Показать ход</button>
+<button class="act" id="reset">Заново</button>
+<button class="act" id="next">Следующая</button>
+</div>
+<div class="row"><button class="act" id="open" aria-expanded="false">Уровни</button></div>
+<div id="map" hidden></div>
+<p id="warn" role="alert"></p>
+<p id="score"></p>
+</section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
